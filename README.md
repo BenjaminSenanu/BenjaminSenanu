@@ -1,7 +1,6 @@
 👋 Hi, I'm Benjamin Senanu
 
 Computer Systems Technology – Networking Student
-Algonquin College
 Ottawa, Canada
 
 I'm passionate about networking, Windows Server administration, Linux, and IT automation.
