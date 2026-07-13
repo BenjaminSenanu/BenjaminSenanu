@@ -1,16 +1,42 @@
-## Hi there 👋
+👋 Hi, I'm Benjamin Senanu
 
-<!--
-**BenjaminSenanu/BenjaminSenanu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Systems Technology – Networking Student
+Algonquin College
+Ottawa, Canada
 
-Here are some ideas to get you started:
+I'm passionate about networking, Windows Server administration, Linux, and IT automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning:
+• Cisco Networking
+• Windows Server
+• Linux Administration
+• Python
+• PowerShell
+
+Current Projects
+• Enterprise Active Directory Lab
+• Enterprise Cisco Network
+• Linux Server Administration
+• IT Automation Scripts
+
+Technical Skills
+• Active Directory
+• Windows Server
+• DNS
+• DHCP
+• Group Policy
+• Cisco IOS
+• VLANs
+• OSPF
+• Linux
+• Python
+• Git
+
+Certifications
+• Google IT Support Professional Certificate
+• Google Data Analytics Professional Certificate
+
+Connect with me
+LinkedIn
+GitHub
+Email
